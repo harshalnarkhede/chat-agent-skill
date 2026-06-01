@@ -11,6 +11,14 @@ Restricts the agent to acting strictly as a conversational chatbot. Ideal for:
 
 When active, all code-writing, file-modifying, image-generating, or terminal-running tools are blocked. The agent will only use reading/searching tools (`view_file`, `list_dir`, `grep_search`) to reference relevant code context.
 
+## Installation
+
+Run this command from the root of your repository to clone and install the chat skill:
+
+```bash
+git clone https://github.com/harshalnarkhede/chat-agent-skill.git .agents/skills/chat
+```
+
 ## How to invoke
 
 ```
