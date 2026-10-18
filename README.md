@@ -24,3 +24,18 @@ git clone https://github.com/harshaldevvv/hands-off.git .agents/skills/chat
 ```
 /chat              # Enter chatbot-only mode
 ```
+
+## Privacy
+
+Hands Off is a plain instruction file (`SKILL.md`) that your agent reads. It contains no code, runs nothing and
+sends nothing anywhere.
+
+## License and disclaimer
+
+Hands Off is free, open source under the [MIT License](LICENSE). Improvements are welcome as issues or pull
+requests.
+
+It is provided as is, without warranty of any kind. A skill guides the agent but does not technically block
+tools: for a hard guarantee, also use your agent's own permission or read-only settings.
+
+Made by [harshal.dev](https://harshal.dev).
