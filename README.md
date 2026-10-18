@@ -16,7 +16,7 @@ When active, all code-writing, file-modifying, image-generating, or terminal-run
 Run this command from the root of your repository to clone and install the chat skill:
 
 ```bash
-git clone https://github.com/harshalnarkhede/chat-agent-skill.git .agents/skills/chat
+git clone https://github.com/harshaldevvv/chat-agent-skill.git .agents/skills/chat
 ```
 
 ## How to invoke
